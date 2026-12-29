@@ -1,3 +1,9 @@
+.site-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+}
+
 .center {
     margin: 0 auto !important;
     float: none !important;
@@ -5,16 +11,54 @@
     width: 960px;
 }
 
-.row-fluid [class*="span6"]:nth-child(2n+1) {
-    margin-left: 0;
+.myDiver {
+    min-height: 600px;
+    height: auto !important;
+    height: 530px;
 }
 
-.myDiver{
-    min-height:530px;
-    height:auto !important;
-    height:530px;
+.navbar-custom {
+    background-image: linear-gradient(to bottom, #B3ACAC, #f2f2f2);
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    padding: 0 15px;
+    min-height: 40px;
 }
-.navbar-inner{
-background-image: linear-gradient(to bottom,#B3ACAC,#f2f2f2);
+
+.navbar-custom .navbar-brand {
+    color: #777777;
+    font-weight: bold;
+    text-shadow: 0 1px 0 #ffffff;
+    font-size: 20px;
+    padding: 10px 15px;
+}
+
+.navbar-custom .navbar-brand:hover,
+.navbar-custom .navbar-brand:focus {
+    color: #333333;
+}
+
+.navbar-custom .nav-link {
+    color: #777777;
+    text-shadow: 0 1px 0 #ffffff;
+    padding: 10px 15px;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link:focus {
+    color: #333333;
+}
+
+.navbar-custom .nav-link.active {
+    color: #555555;
+    background-color: #e5e5e5;
+    border-radius: 4px;
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.125);
+}
+
+.navbar-custom .navbar-toggler {
+    padding: 4px 10px;
+    border: 1px solid #bbbbbb;
+    background-color: #e5e5e5;
 }
 

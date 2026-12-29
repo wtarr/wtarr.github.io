@@ -44,6 +44,20 @@
     padding: 10px 15px;
 }
 
+@media (min-width: 992px) {
+    .navbar-custom .navbar-brand {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .navbar-custom .nav-link {
+        padding-right: 4px;
+        padding-left: 4px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}
+
 .navbar-custom .nav-link:hover,
 .navbar-custom .nav-link:focus {
     color: #333333;
